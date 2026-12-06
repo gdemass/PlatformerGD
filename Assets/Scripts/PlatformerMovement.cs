@@ -11,6 +11,7 @@ public Animator animator;
 public SpriteRenderer sprite;
 
 
+
 //to check if the player is on the ground
 private bool isGrounded = false;
 private bool onPlatform = false;
